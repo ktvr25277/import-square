@@ -50,6 +50,17 @@
       "pageviews": 11,
       "revenue_jpy": 3,
       "note": "SC 28d filtered to import; AdSense site table 30d"
+    },
+    {
+      "date": "2026-12-12",
+      "scope": "import.bloomsfun.com",
+      "clicks": 0,
+      "impressions": 215,
+      "ctr": 0,
+      "avg_position": 40.2,
+      "pageviews": 19,
+      "revenue_jpy": 2,
+      "note": "SC 28d filtered to import; AdSense site table 30d"
     }
   ],
   "seo_changes": [
@@ -61,11 +72,15 @@
       "reason": "queries: 関税 計算 ツール / 関税 いくら かかる"
     }
   ],
-  "last_run": "2026-11-29",
+  "last_run": "2026-12-12",
   "fix_log": [
     {
       "date": "2026-11-14",
       "note": "exceptions.html / en-exceptions.html: 3% row example toys->furniture to match customs table"
+    },
+    {
+      "date": "2026-12-12",
+      "note": "no content change; NTA site down (maintenance) so No.6563 unverified; MOF PDF unreadable via text"
     }
   ]
 }
