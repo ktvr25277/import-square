@@ -1,6 +1,6 @@
 (function () {
   var $ = function (id) { return document.getElementById(id); };
-  var price = $('price'), slide = $('slide'), cat = $('cat'), xbox = $('xbox'), xrate = $('xrate');
+  var price = $('price'), slide = $('slide'), cat = $('cat'), xbox = $('xbox'), xrate = $('xrate'), food = $('food');
   if (!price || !slide) return;
   var CUT = 16666, MAX = parseFloat(slide.max);
   function yen(n) { return Math.floor(n).toLocaleString('ja-JP') + '円'; }
@@ -13,11 +13,12 @@
     var rate = isX ? parseFloat(xrate.value) : parseFloat(cat.value);
     if (!(rate >= 0)) rate = 0;
     var tv = p * 0.6;
+    var vp = food && food.checked ? 8 : 10;
     var free = tv <= 10000 && !isX;
     var duty = 0, vat = 0, msg = '', cls = '';
     if (!free) {
       duty = Math.floor(tv * rate / 100);
-      vat = Math.floor((tv + duty) * 0.10);
+      vat = Math.floor((tv + duty) * vp / 100 + 1e-9);
     }
     var tax = duty + vat;
     $('total').innerHTML = Math.floor(tax).toLocaleString('ja-JP') + '<small>円</small>';
@@ -35,7 +36,7 @@
     var d = '課税価格 ' + tv.toLocaleString('ja-JP', { maximumFractionDigits: 1 }) + '円（商品代×0.6）';
     if (free) d += ' ＝ 1万円以下なので、関税も消費税も原則かかりません。';
     else if (isX && tv <= 10000) d += ' ＝ 1万円以下でも、この品物は免税になりません。';
-    else d += ' ／ 関税 ' + rate + '% ／ 消費税10%（地方消費税込み）';
+    else d += ' ／ 関税 ' + rate + '% ／ 消費税' + vp + '%（地方消費税込み）';
     $('detail').textContent = d + '。端数処理は実際の通関と異なる場合があります。';
     var cutPct = isX ? 0 : (CUT / MAX * 100);
     slide.style.setProperty('--cut', cutPct + '%');
@@ -45,6 +46,7 @@
   slide.addEventListener('input', function () { price.value = slide.value; render(); });
   price.addEventListener('input', render);
   cat.addEventListener('change', render);
+  if (food) food.addEventListener('change', render);
   xrate.addEventListener('input', render);
   render();
 })();

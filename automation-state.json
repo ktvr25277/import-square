@@ -1,86 +1,108 @@
 {
-  "metrics_history": [
-    {
-      "date": "2026-10-17",
-      "scope": "import.bloomsfun.com",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "avg_position": null,
-      "pageviews": 67,
-      "revenue_jpy": 2,
-      "note": "pageviews/revenue are AdSense last-30-days; site launched 2026-10-11"
-    },
-    {
-      "date": "2026-10-24",
-      "clicks": 0,
-      "impressions": 0,
-      "ctr": 0,
-      "avg_position": null,
-      "pageviews": 69,
-      "revenue_jpy": 2
-    },
-    {
-      "date": "2026-11-07",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "avg_position": 5,
-      "pageviews": 71,
-      "revenue_jpy": 2
-    },
-    {
-      "date": "2026-11-14",
-      "scope": "import.bloomsfun.com",
-      "clicks": 0,
-      "impressions": 3,
-      "ctr": 0,
-      "avg_position": 5,
-      "pageviews": 5,
-      "revenue_jpy": 1,
-      "note": "SC 28d filtered to import.bloomsfun.com; AdSense site table 30d (import: 5 PV, JPY1). Earlier PV figures may have been all-site."
-    },
-    {
-      "date": "2026-11-29",
-      "scope": "import.bloomsfun.com",
-      "clicks": 0,
-      "impressions": 92,
-      "ctr": 0,
-      "avg_position": 26.2,
-      "pageviews": 11,
-      "revenue_jpy": 3,
-      "note": "SC 28d filtered to import; AdSense site table 30d"
-    },
-    {
-      "date": "2026-12-12",
-      "scope": "import.bloomsfun.com",
-      "clicks": 0,
-      "impressions": 215,
-      "ctr": 0,
-      "avg_position": 40.2,
-      "pageviews": 19,
-      "revenue_jpy": 2,
-      "note": "SC 28d filtered to import; AdSense site table 30d"
-    }
-  ],
-  "seo_changes": [
-    {
-      "date": "2026-11-29",
-      "page": "calculator.html",
-      "before": "海外通販の税金をその場で計算 | 関税スクエア",
-      "after": "関税の計算ツール｜海外通販の関税・消費税がいくらかかるか計算 | 関税スクエア",
-      "reason": "queries: 関税 計算 ツール / 関税 いくら かかる"
-    }
-  ],
-  "last_run": "2026-12-12",
-  "fix_log": [
-    {
-      "date": "2026-11-14",
-      "note": "exceptions.html / en-exceptions.html: 3% row example toys->furniture to match customs table"
-    },
-    {
-      "date": "2026-12-12",
-      "note": "no content change; NTA site down (maintenance) so No.6563 unverified; MOF PDF unreadable via text"
-    }
-  ]
+ "metrics_history": [
+  {
+   "date": "2026-10-17",
+   "scope": "import.bloomsfun.com",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "avg_position": null,
+   "pageviews": 67,
+   "revenue_jpy": 2,
+   "note": "pageviews/revenue are AdSense last-30-days; site launched 2026-10-11"
+  },
+  {
+   "date": "2026-10-24",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "avg_position": null,
+   "pageviews": 69,
+   "revenue_jpy": 2
+  },
+  {
+   "date": "2026-11-07",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "avg_position": 5,
+   "pageviews": 71,
+   "revenue_jpy": 2
+  },
+  {
+   "date": "2026-11-14",
+   "scope": "import.bloomsfun.com",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "avg_position": 5,
+   "pageviews": 5,
+   "revenue_jpy": 1,
+   "note": "SC 28d filtered to import.bloomsfun.com; AdSense site table 30d (import: 5 PV, JPY1). Earlier PV figures may have been all-site."
+  },
+  {
+   "date": "2026-11-29",
+   "scope": "import.bloomsfun.com",
+   "clicks": 0,
+   "impressions": 92,
+   "ctr": 0,
+   "avg_position": 26.2,
+   "pageviews": 11,
+   "revenue_jpy": 3,
+   "note": "SC 28d filtered to import; AdSense site table 30d"
+  },
+  {
+   "date": "2026-12-12",
+   "scope": "import.bloomsfun.com",
+   "clicks": 0,
+   "impressions": 215,
+   "ctr": 0,
+   "avg_position": 40.2,
+   "pageviews": 19,
+   "revenue_jpy": 2,
+   "note": "SC 28d filtered to import; AdSense site table 30d"
+  },
+  {
+   "date": "2026-12-13",
+   "scope": "import.bloomsfun.com",
+   "clicks": 0,
+   "impressions": 228,
+   "ctr": 0,
+   "avg_position": 38.8,
+   "pageviews": 20,
+   "revenue_jpy": 3,
+   "note": "SC 28d filtered to import; AdSense site table 30d"
+  }
+ ],
+ "seo_changes": [
+  {
+   "date": "2026-11-29",
+   "page": "calculator.html",
+   "before": "海外通販の税金をその場で計算 | 関税スクエア",
+   "after": "関税の計算ツール｜海外通販の関税・消費税がいくらかかるか計算 | 関税スクエア",
+   "reason": "queries: 関税 計算 ツール / 関税 いくら かかる"
+  },
+  {
+   "date": "2026-12-13",
+   "page": "basics.html",
+   "before": "関税と消費税、どっちがいくら？海外通販の税金の計算順 | 関税スクエア",
+   "after": "関税と消費税の計算方法｜いくらから払う？海外通販の計算順 | 関税スクエア",
+   "reason": "queries: 関税 計算 / 関税 消費税 / 関税 いくらから"
+  }
+ ],
+ "last_run": "2026-12-13",
+ "fix_log": [
+  {
+   "date": "2026-11-14",
+   "note": "exceptions.html / en-exceptions.html: 3% row example toys->furniture to match customs table"
+  },
+  {
+   "date": "2026-12-12",
+   "note": "no content change; NTA site down (maintenance) so No.6563 unverified; MOF PDF unreadable via text"
+  },
+  {
+   "date": "2026-12-13",
+   "note": "Food/drink import consumption tax is 8% not 10%: added checkbox to calculator (ja/en, top and calculator pages), fixed basics/examples/exceptions. NTA 6563/6303/6102 verified. Food rate 1% bill (222nd Diet) not enacted as of 12/13 (committee rejected 12/11, plenary pending): recheck next week. R9 tax reform outline not yet released: recheck."
+  }
+ ]
 }
