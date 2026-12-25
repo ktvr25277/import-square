@@ -83,6 +83,17 @@
       "pageviews": 23,
       "revenue_jpy": 2,
       "note": "SC 28d filtered to import (data to 12/16); AdSense site table 30d"
+    },
+    {
+      "date": "2026-12-26",
+      "scope": "import.bloomsfun.com",
+      "clicks": 0,
+      "impressions": 240,
+      "ctr": 0,
+      "avg_position": 40.3,
+      "pageviews": 27,
+      "revenue_jpy": 1,
+      "note": "SC 28d filtered to import (to 12/23); AdSense site table 30d"
     }
   ],
   "seo_changes": [
@@ -101,7 +112,7 @@
       "reason": "queries: 関税 計算 / 関税 消費税 / 関税 いくらから"
     }
   ],
-  "last_run": "2026-12-19",
+  "last_run": "2026-12-26",
   "fix_log": [
     {
       "date": "2026-11-14",
@@ -118,6 +129,10 @@
     {
       "date": "2026-12-19",
       "note": "Food/drink 1% law enacted (Act 102 of 2026, passed 12/14); NTA Q&A (R8.12 rev) confirms imports from bonded area also 1% from 2027-04-01 to 2029-03-31. Updated basics/en-basics + sources/en-sources history. Calculator unchanged (still 8%, current law). Customs simplified rate table unchanged. R9 tax reform outline on small-value import exemption: not confirmed (search returned only FY2026 materials; recheck next week). No title changes this week (avg position ~39, 0 clicks)."
+    },
+    {
+      "date": "2026-12-26",
+      "note": "No content change. Customs simplified rate table and NTA 6563 unchanged (R8.4.1 basis). R9 tax reform outline cabinet-approved 12/25 but MOF PDF not readable as text and no secondary source found mentioning a new small-value import change: unconfirmed, recheck. No title changes (pos ~40, 0 clicks). Policy center: no issues. All main pages 200."
     }
   ]
 }
