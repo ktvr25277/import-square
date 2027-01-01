@@ -94,6 +94,17 @@
       "pageviews": 27,
       "revenue_jpy": 1,
       "note": "SC 28d filtered to import (to 12/23); AdSense site table 30d"
+    },
+    {
+      "date": "2027-01-02",
+      "scope": "import.bloomsfun.com",
+      "clicks": 0,
+      "impressions": 224,
+      "ctr": 0,
+      "avg_position": 37.2,
+      "pageviews": 35,
+      "revenue_jpy": 1,
+      "note": "SC 28d filtered to import (to 12/30); AdSense site table 30d"
     }
   ],
   "seo_changes": [
@@ -112,7 +123,7 @@
       "reason": "queries: 関税 計算 / 関税 消費税 / 関税 いくらから"
     }
   ],
-  "last_run": "2026-12-26",
+  "last_run": "2027-01-02",
   "fix_log": [
     {
       "date": "2026-11-14",
@@ -133,6 +144,10 @@
     {
       "date": "2026-12-26",
       "note": "No content change. Customs simplified rate table and NTA 6563 unchanged (R8.4.1 basis). R9 tax reform outline cabinet-approved 12/25 but MOF PDF not readable as text and no secondary source found mentioning a new small-value import change: unconfirmed, recheck. No title changes (pos ~40, 0 clicks). Policy center: no issues. All main pages 200."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "No content change. Customs simplified rate table and NTA 6563 (R8.4.1 basis) unchanged. R9 tax reform outline (cabinet 12/25): MOF summary PDF is image-only, not readable as text; no secondary source found on small-value import change: unconfirmed, recheck. Top import query: 洋服 消費税 いくら (10 imp), pages calculator 97 imp, 0 clicks, pos ~37: no title changes (basics changed 12/13, within 3 weeks; calculator changed 11/29 but pos far off). Policy center: no issues. Top page 200."
     }
   ]
 }
